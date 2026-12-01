@@ -4,6 +4,7 @@
    Follow the slides. Write each rule under its task comment.
    ========================================================== */
 
+
 /* ---------- Provided styles: do not change these ---------- */
 
 body {
@@ -98,22 +99,54 @@ main > section {
    ========================================================== */
 
 /* R1: Reset and page edges */
+*, 
+*::before, 
+*::after {
+  box-sizing: border-box;
+}
 
 
 /* R2: Project cards (box model) */
+.card {
+width: 280px; padding: 20px; border: 3px solid #1F3864;
+}
+
 
 
 /* R3: Scrolling schedule (overflow) */
-
+.schedule-box {
+  height:200px ;
+  overflow:auto; 
+  padding: 0 20px;
+}
 
 /* R4: Floated poster (float) */
+.poster {
+  float: right;
+  margin-left: 24px;
+  margin-bottom: 16px;
+}
 
-
+.about {
+  display: flow-root;
+}
 /* R5: Winner badge (position) */
+.card {
+  position: relative; 
+}
 
+.badge {
+  position: fixed;
+  top: 12;
+  right: 12;
+}
 
 /* R6: Sticky header (position) */
-
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
 
 /* ==========================================================
    PART 2: FLEXBOX
