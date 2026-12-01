@@ -140,9 +140,9 @@ width: 280px; padding: 20px; border: 3px solid #1F3864;
 }
 
 .badge {
-  position: fixed;
-  top: 12;
-  right: 12;
+  position:absolute;
+  top: -12px;
+  right: -12px;
 }
 
 /* R6: Sticky header (position) */
@@ -183,8 +183,15 @@ width: 280px; padding: 20px; border: 3px solid #1F3864;
    ========================================================== */
 
 /* G1: Gallery grid */
+.gallery-grid{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
 
-
+}
+.tile {
+  margin: 0;
+}
 /* ==========================================================
    STRETCH (only after everything above is done and pushed)
    ========================================================== */
